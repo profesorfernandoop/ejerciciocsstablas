@@ -1,0 +1,87 @@
+@import url(util.css);
+html{
+    font-size: 1.5em;
+    font-family:sans-serif;
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+table.tabla{
+    width: 100%;
+}
+table.tabla th,.tabla td{
+    padding:0.50rem;
+}
+
+table.tabla.tablaconborde{
+    border-collapse: collapse;
+	border: 2px solid #41a0ff ;
+}
+
+
+table.tabla.tablaconborde td,.tabla.tablaconborde th{
+	border: 1px solid #41a0ff ;
+}
+
+table.tabla.tablacebra thead tr{
+    background-color: rgb(5, 140, 218);
+    color:white;
+}
+
+table.tabla.tablacebra  th{ 
+    font-weight: 200;
+}
+
+table.tabla.tablacebra tbody tr:nth-of-type(even){
+    background-color: #fdfdfd;
+	color:black;
+}
+
+table.tabla.tablacebra tbody tr:nth-of-type(odd){
+    background-color:#abe3fd;
+    color:black;
+}
+table.tabla.tabla-hover tbody tr:hover{
+    background-color: beige;
+
+}
+
+table.tabla.col1centrada tbody td:nth-of-type(1){
+   text-align: center;
+}
+table.tabla.col1derecha tbody td:nth-of-type(1){
+    text-align: right;
+ }
+table.tabla.col2derecha tbody td:nth-of-type(2){
+    text-align: right;
+ }
+table.tabla.col2centrada tbody td:nth-of-type(2){
+    text-align: center;
+ }
+table.tabla.col3centrada tbody td:nth-of-type(3){
+    text-align: center;
+ }
+table.tabla.col3derecha tbody td:nth-of-type(3){
+    text-align: right;
+ }
+ .selectcolor{
+     background-color:beige
+ }
+
+ h1.rojo {
+    color: red;
+  }
+  h1{
+    color:blue;
+  }
+/* CLASES DE UTILIDADES GENERICAS. TRASLADARLAS CUANDO TENGO TIEMPO
+   A UN ARCHIVO UTIL.CSS
+   DESPUES BASTARA CON INCLUIRLO MEDIANTE LA DIRECTIVA @import
+
+   @import url(util.css);
+
+   */
+
